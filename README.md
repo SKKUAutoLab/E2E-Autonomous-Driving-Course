@@ -41,3 +41,20 @@ source install/local_setup.bash
 colcon build --symlink-install --packages-select e2e_pkg --allow-overriding e2e_pkg
 source install/local_setup.bash
 ```
+
+
+## 시뮬레이터 실행
+'''
+sudo killall -9 gazebo gzserver gzclient; gazebo ./src/simulation_pkg/worlds/track.world --verbose -s libgazebo_ros_factory.so
+'''
+### YOLO 자율주행
+```
+cd ~/E2E-Autonomous-Driving-Course
+sudo killall -9 gazebo gzserver gzclient; ros2 launch simulation_pkg driving_sim.launch.py
+```
+
+### E2E 자율주행
+```
+cd ~/E2E-Autonomous-Driving-Course
+sudo killall -9 gazebo gzserver gzclient; ros2 launch simulation_pkg e2e_sim.launch.py
+```

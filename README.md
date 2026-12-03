@@ -44,9 +44,9 @@ source install/local_setup.bash
 
 
 ## 시뮬레이터 실행
-'''
+```
 sudo killall -9 gazebo gzserver gzclient; gazebo ./src/simulation_pkg/worlds/track.world --verbose -s libgazebo_ros_factory.so
-'''
+```
 ### YOLO 자율주행
 ```
 cd ~/E2E-Autonomous-Driving-Course

@@ -51,7 +51,7 @@ FAST_PENALTY_GAIN = 3.0   # 곡선에서 목표보다 빠를 때 벌점 배율: 
 SPEED_LOSS_WEIGHT = 1.0   # 조향 Loss 대비 속도 Loss의 비중
 
 
-SAVE_DIR = '/home/hyo/E2E-course' #모델 저장 경로(수정)
+SAVE_DIR = '/home/hyo/E2E-Autonomous-Driving-Course' #모델 저장 경로(수정)
 BEST_MODEL_PATH = os.path.join(SAVE_DIR, 'e2e_speed_best.pt')
 LAST_MODEL_PATH = os.path.join(SAVE_DIR, 'e2e_speed_last.pt')
 

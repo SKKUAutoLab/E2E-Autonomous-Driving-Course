@@ -22,7 +22,7 @@ import torchvision.transforms as transforms
 # -------------------------------
 PUB_TOPIC_NAME = "topic_control_signal"
 SUB_TOPIC_NAME = "/camera/image_raw"
-MODEL_PATH = "/home/hyo/E2E-course/e2e_best.pt" #모델 경로(수정)
+MODEL_PATH = "/home/hyo/E2E-Autonomous-Driving-Course/e2e_best.pt" #모델 경로(수정)
 
 STEERING_MAX_ABS = 7.0
 SPEED_MAX = 255.0

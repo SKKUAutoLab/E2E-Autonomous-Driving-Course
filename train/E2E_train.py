@@ -36,7 +36,7 @@ LR = 1e-4
 WARMUP_EPOCHS = 3
 
 
-SAVE_DIR = '/home/hyo/E2E-course' #모델 저장 경로(수정)
+SAVE_DIR = '/home/hyo/E2E-Autonomous-Driving-Course' #모델 저장 경로(수정)
 BEST_MODEL_PATH = os.path.join(SAVE_DIR, 'e2e_best.pt')
 LAST_MODEL_PATH = os.path.join(SAVE_DIR, 'e2e_last.pt')
 
